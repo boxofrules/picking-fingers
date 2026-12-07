@@ -119,6 +119,42 @@
               "w": 0.1063,
               "h": 0.1943,
               "label": "OUT"
+            },
+            {
+              "panel": "sys",
+              "shape": "ellipse",
+              "x": 0.9437,
+              "y": 0.0514,
+              "w": 0.0344,
+              "h": 0.0629,
+              "label": "Settings"
+            },
+            {
+              "event": "scope_settings",
+              "shape": "ellipse",
+              "x": 0.9062,
+              "y": 0.7143,
+              "w": 0.0437,
+              "h": 0.08,
+              "label": "Scope speed"
+            },
+            {
+              "event": "scope_settings",
+              "shape": "ellipse",
+              "x": 0.9062,
+              "y": 0.8571,
+              "w": 0.0437,
+              "h": 0.08,
+              "label": "Scope zoom"
+            },
+            {
+              "event": "scope_toggled",
+              "shape": "rect",
+              "x": 0.0195,
+              "y": 0.7043,
+              "w": 0.8539,
+              "h": 0.2714,
+              "label": "Scope"
             }
           ]
         },
@@ -300,6 +336,13 @@
         },
         "to": {}
       }
+    },
+    "link_opened": {
+      "label": "Link opened",
+      "description": "The user opened a link the plugin shows.",
+      "props": {
+        "link": {}
+      }
     }
   },
   "props": {
@@ -417,6 +460,33 @@
     "to": {
       "label": "To version",
       "type": "string"
+    },
+    "link": {
+      "label": "Link",
+      "type": "string",
+      "description": "Which link was opened, by its own name. Builds from 7 Dec 2026 send link_opened; older ones sent link_click with target.",
+      "values": {
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "youtube": "YouTube",
+        "spotify": "Spotify",
+        "apple": "Apple Music",
+        "site": "Box Of Rules site",
+        "support": "Support",
+        "feedback": "Ideas",
+        "survey": "Listener survey",
+        "docs": "Manual",
+        "update-download": "Update download",
+        "lang-menu": "Lang menu",
+        "listen-menu": "Listen menu",
+        "listen-spotify": "Listen: Spotify",
+        "listen-apple": "Listen: Apple Music",
+        "listen-youtube": "Listen: YouTube",
+        "privacy": "Privacy policy",
+        "apa-terms": "Audio Plugin Analytics terms",
+        "privacy-open-stats": "Privacy policy (sharing question)",
+        "apa-terms-card": "Apa terms card"
+      }
     }
   },
   "parts": [
