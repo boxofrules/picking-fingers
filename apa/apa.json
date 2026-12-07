@@ -10,7 +10,117 @@
         {
           "file": "images/main.png",
           "alt": "The Picking Fingers interface, main view.",
-          "caption": "Main view"
+          "caption": "Main view",
+          "hotspots": [
+            {
+              "control": "in_level",
+              "shape": "ellipse",
+              "x": 0.0359,
+              "y": 0.3314,
+              "w": 0.1063,
+              "h": 0.1943,
+              "label": "IN"
+            },
+            {
+              "control": "voice",
+              "shape": "rect",
+              "x": 0.1969,
+              "y": 0.2486,
+              "w": 0.0563,
+              "h": 0.0371,
+              "label": "Voice on or off"
+            },
+            {
+              "control": "pick_voice",
+              "shape": "rect",
+              "x": 0.1641,
+              "y": 0.3029,
+              "w": 0.1219,
+              "h": 0.0514,
+              "label": "Pick 1"
+            },
+            {
+              "control": "pick_voice",
+              "shape": "rect",
+              "x": 0.1641,
+              "y": 0.3686,
+              "w": 0.1219,
+              "h": 0.0514,
+              "label": "Pick 2"
+            },
+            {
+              "control": "fingers_voice",
+              "shape": "rect",
+              "x": 0.1641,
+              "y": 0.44,
+              "w": 0.1219,
+              "h": 0.0514,
+              "label": "Fingers 1"
+            },
+            {
+              "control": "fingers_voice",
+              "shape": "rect",
+              "x": 0.1641,
+              "y": 0.5057,
+              "w": 0.1219,
+              "h": 0.0514,
+              "label": "Fingers 2"
+            },
+            {
+              "control": "match_volumes",
+              "shape": "rect",
+              "x": 0.1625,
+              "y": 0.5771,
+              "w": 0.1391,
+              "h": 0.0457,
+              "label": "Auto-gain"
+            },
+            {
+              "control": "bite",
+              "shape": "ellipse",
+              "x": 0.3078,
+              "y": 0.3314,
+              "w": 0.1063,
+              "h": 0.1943,
+              "label": "Bite"
+            },
+            {
+              "control": "attack",
+              "shape": "ellipse",
+              "x": 0.4438,
+              "y": 0.3314,
+              "w": 0.1063,
+              "h": 0.1943,
+              "label": "Attack"
+            },
+            {
+              "control": "blend",
+              "shape": "ellipse",
+              "x": 0.5797,
+              "y": 0.3314,
+              "w": 0.1063,
+              "h": 0.1943,
+              "label": "Blend"
+            },
+            {
+              "control": "tone",
+              "shape": "ellipse",
+              "x": 0.7156,
+              "y": 0.3314,
+              "w": 0.1063,
+              "h": 0.1943,
+              "label": "Tone"
+            },
+            {
+              "control": "level",
+              "shape": "ellipse",
+              "x": 0.8516,
+              "y": 0.3314,
+              "w": 0.1063,
+              "h": 0.1943,
+              "label": "OUT"
+            }
+          ]
         },
         {
           "file": "images/question.png",
