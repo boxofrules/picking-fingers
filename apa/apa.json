@@ -1,0 +1,315 @@
+{
+  "$schema": "https://raw.githubusercontent.com/sournd/open-plugin-analytics/main/schema/apa.schema.json",
+  "spec": "0.1",
+  "products": {
+    "picking-fingers": {
+      "name": "Picking Fingers",
+      "description": "Pick tone from fingers, fingers tone from pick. A free bass plugin.",
+      "url": "https://plugins.boxofrules.com/plugins/picking-fingers",
+      "images": [
+        {
+          "file": "images/main.png",
+          "alt": "The Picking Fingers interface, main view.",
+          "caption": "Main view"
+        },
+        {
+          "file": "images/question.png",
+          "alt": "The question Picking Fingers asks before it shares any usage statistics.",
+          "caption": "Asks first"
+        }
+      ]
+    }
+  },
+  "events": {
+    "opened": {
+      "label": "Window opened",
+      "description": "The plugin window was opened (once per editor open)."
+    },
+    "closed": {
+      "label": "Window closed",
+      "description": "The plugin window was closed."
+    },
+    "panel_opened": {
+      "label": "Panel opened",
+      "description": "A panel inside the plugin was opened.",
+      "props": {
+        "panel": {}
+      }
+    },
+    "panel_closed": {
+      "label": "Panel closed",
+      "description": "A panel inside the plugin was closed (also fires for panels still open when the window closes).",
+      "props": {
+        "panel": {}
+      }
+    },
+    "control_changed": {
+      "label": "Control moved",
+      "description": "A parameter gesture ended; a control was touched.",
+      "props": {
+        "control": {}
+      }
+    },
+    "audio_context": {
+      "label": "Audio set-up",
+      "description": "The host's audio setup, sent when the host changes the sample rate, block size or channel count.",
+      "props": {
+        "sample_rate": {},
+        "block_size": {},
+        "channels": {}
+      }
+    },
+    "config_snapshot": {
+      "label": "Settings snapshot",
+      "description": "The instance's dial settings and format at that moment.",
+      "props": {
+        "fmt": {},
+        "stereo": {},
+        "bypass": {},
+        "in": {},
+        "voice": {},
+        "bite": {},
+        "attack": {},
+        "tone": {},
+        "out": {},
+        "blend": {},
+        "pick_voice": {},
+        "fingers_voice": {},
+        "auto_gain": {},
+        "denoise": {}
+      }
+    },
+    "perf_sample": {
+      "label": "Load sample",
+      "description": "Health of the instance: DSP CPU load and dropout count, as the SYS panel shows.",
+      "props": {
+        "cpu_pct": {},
+        "xruns": {},
+        "ui_lang": {
+          "description": "Arrives as \"other\" on this project: the plugin does not pass this text on.",
+          "values": {
+            "other": "Not passed on"
+          }
+        }
+      }
+    },
+    "link_click": {
+      "label": "Link opened",
+      "description": "The user clicked a link or button that opens a web page or menu.",
+      "props": {
+        "target": {}
+      }
+    },
+    "stats_copied": {
+      "label": "System info copied",
+      "description": "The user copied their SYS block, usually to report a problem."
+    },
+    "lang_selected": {
+      "label": "Language picked",
+      "description": "The user picked a UI language.",
+      "props": {
+        "lang": {
+          "values": {
+            "en": "En",
+            "zh": "Zh",
+            "hi": "Hi",
+            "es": "Es",
+            "fr": "Fr",
+            "ar": "Ar",
+            "bn": "Bn",
+            "pt": "Pt",
+            "ru": "Ru",
+            "ur": "Ur",
+            "ja": "Ja",
+            "it": "It",
+            "de": "De",
+            "sv": "Sv",
+            "pl": "Pl",
+            "nl": "Nl",
+            "fi": "Fi",
+            "uk": "Uk",
+            "id": "Id",
+            "th": "Th"
+          }
+        }
+      }
+    },
+    "scope_toggled": {
+      "label": "Scope switched",
+      "description": "The waveform scope was switched on or off.",
+      "props": {
+        "on": {
+          "values": {
+            "0": "0",
+            "1": "1"
+          }
+        }
+      }
+    },
+    "scope_settings": {
+      "label": "Scope settings on close",
+      "description": "The scope state the user settled on when closing the window.",
+      "props": {
+        "on": {
+          "values": {
+            "0": "0",
+            "1": "1"
+          }
+        },
+        "speed": {
+          "unit": "percent"
+        },
+        "zoom": {
+          "unit": "percent"
+        }
+      }
+    },
+    "support_nudge": {
+      "label": "Support card",
+      "description": "The every-20th-open support nudge was shown or answered.",
+      "props": {
+        "action": {
+          "values": {
+            "shown": "Shown",
+            "support": "Support",
+            "later": "Later",
+            "never": "Never"
+          }
+        }
+      }
+    },
+    "update_offered": {
+      "label": "Update offered",
+      "description": "Whether the update check found a newer version to offer.",
+      "props": {
+        "found": {
+          "values": {
+            "0": "0",
+            "1": "1"
+          }
+        },
+        "to": {}
+      }
+    }
+  },
+  "props": {
+    "panel": {
+      "label": "Panel",
+      "type": "string",
+      "values": {
+        "sys": "Settings (SYS)",
+        "lang": "Language",
+        "listen": "Listen menu",
+        "open-stats": "Sharing question"
+      }
+    },
+    "control": {
+      "label": "Control",
+      "type": "string",
+      "description": "The parameter IDs control_changed carries.",
+      "values": {
+        "bypass": "Bypass",
+        "in_level": "In Level",
+        "voice": "Voice",
+        "bite": "Bite",
+        "attack": "Attack",
+        "tone": "Tone",
+        "level": "Out Level",
+        "pick_voice": "Pick Voice",
+        "fingers_voice": "Fingers Voice",
+        "blend": "Blend",
+        "match_volumes": "Match Voice Volumes",
+        "denoise": "Denoise"
+      }
+    },
+    "sample_rate": {
+      "label": "Sample rate",
+      "type": "number",
+      "unit": "hz",
+      "summary": "breakdown"
+    },
+    "block_size": {
+      "label": "Block size",
+      "type": "number",
+      "unit": "samples",
+      "summary": "breakdown"
+    },
+    "channels": {
+      "label": "Channels",
+      "type": "number",
+      "summary": "breakdown"
+    },
+    "cpu_pct": {
+      "label": "Processor load",
+      "type": "number",
+      "unit": "percent",
+      "summary": "average"
+    },
+    "xruns": {
+      "label": "Dropouts",
+      "type": "number",
+      "summary": "sum"
+    },
+    "ui_lang": {
+      "label": "Interface language",
+      "type": "string"
+    },
+    "target": {
+      "label": "Link",
+      "type": "string",
+      "values": {
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "youtube": "YouTube",
+        "spotify": "Spotify",
+        "apple": "Apple Music",
+        "site": "Box Of Rules site",
+        "support": "Support",
+        "feedback": "Ideas",
+        "survey": "Listener survey",
+        "docs": "Manual",
+        "update-download": "Update download",
+        "lang-menu": "Lang menu",
+        "listen-menu": "Listen menu",
+        "listen-spotify": "Listen: Spotify",
+        "listen-apple": "Listen: Apple Music",
+        "listen-youtube": "Listen: YouTube",
+        "privacy": "Privacy policy",
+        "apa-terms": "Audio Plugin Analytics terms",
+        "privacy-open-stats": "Privacy policy (sharing question)",
+        "apa-terms-card": "Apa terms card"
+      }
+    },
+    "lang": {
+      "label": "Language",
+      "type": "string"
+    },
+    "on": {
+      "label": "On",
+      "type": "number"
+    },
+    "speed": {
+      "label": "Speed",
+      "type": "number"
+    },
+    "zoom": {
+      "label": "Zoom",
+      "type": "number"
+    },
+    "action": {
+      "label": "Action",
+      "type": "string"
+    },
+    "found": {
+      "label": "Newer version found",
+      "type": "number"
+    },
+    "to": {
+      "label": "To version",
+      "type": "string"
+    }
+  },
+  "parts": [
+    "controls.json"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "https://raw.githubusercontent.com/sournd/open-plugin-analytics/main/schema/apa-part.schema.json",
+  "props": {
+    "fmt": {
+      "label": "Fmt",
+      "description": "Plugin format the host loaded (JUCE wrapper description, e.g. VST3, AU, AAX, Standalone)",
+      "type": "string"
+    },
+    "stereo": {
+      "label": "Stereo",
+      "description": "1 if the instance runs on a stereo (2+ output) bus, 0 if mono",
+      "type": "number",
+      "values": {
+        "0": "Mono",
+        "1": "Stereo"
+      },
+      "summary": "breakdown"
+    },
+    "bypass": {
+      "label": "Bypass state",
+      "type": "number",
+      "values": {
+        "0": "Active",
+        "1": "Bypassed"
+      },
+      "summary": "breakdown"
+    },
+    "in": {
+      "label": "IN dial (In Level)",
+      "type": "number",
+      "unit": "dB, range -24..+",
+      "summary": "average"
+    },
+    "voice": {
+      "label": "VOICE mode index",
+      "type": "number",
+      "values": {
+        "0": "OFF",
+        "1": "PICK",
+        "2": "FINGERS"
+      },
+      "summary": "breakdown"
+    },
+    "bite": {
+      "label": "BITE dial",
+      "type": "number",
+      "unit": "percent 0..100",
+      "summary": "average"
+    },
+    "attack": {
+      "label": "ATTACK dial (transient stage depth)",
+      "type": "number",
+      "unit": "dB",
+      "summary": "average"
+    },
+    "tone": {
+      "label": "TONE dial (tilt around 800 Hz)",
+      "type": "number",
+      "unit": "dB, range -6..+6",
+      "summary": "average"
+    },
+    "out": {
+      "label": "OUT dial (Out Level)",
+      "type": "number",
+      "unit": "dB, range -24..+",
+      "summary": "average"
+    },
+    "blend": {
+      "label": "Blend",
+      "description": "BLEND dial, dry to voiced (100 = fully voiced)",
+      "type": "number",
+      "unit": "percent 0..100",
+      "summary": "average"
+    },
+    "pick_voice": {
+      "label": "Which kernel PICK mode uses",
+      "type": "number",
+      "values": {
+        "0": "VOICE 1",
+        "1": "VOICE 2"
+      },
+      "summary": "breakdown"
+    },
+    "fingers_voice": {
+      "label": "Which kernel FINGERS mode uses",
+      "type": "number",
+      "values": {
+        "0": "VOICE 1",
+        "1": "VOICE 2"
+      },
+      "summary": "breakdown"
+    },
+    "auto_gain": {
+      "label": "Match Voice Volumes (AUTO GAIN) switch",
+      "type": "number",
+      "values": {
+        "0": "Off",
+        "1": "On"
+      },
+      "summary": "breakdown"
+    },
+    "denoise": {
+      "label": "Denoise",
+      "description": "DENOISE dial, multiband noise reducer ahead of the engine (0 = out of the path)",
+      "type": "number",
+      "unit": "percent 0..100",
+      "summary": "average"
+    }
+  }
+}
