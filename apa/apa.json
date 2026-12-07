@@ -6,6 +6,7 @@
       "name": "Picking Fingers",
       "description": "Pick tone from fingers, fingers tone from pick. A free bass plugin.",
       "url": "https://plugins.boxofrules.com/plugins/picking-fingers",
+      "icon": "icon.png",
       "images": [
         {
           "file": "images/main.png",
